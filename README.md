@@ -16,20 +16,23 @@ FLOP Network is on **testnet**. This is an independent community list and is not
 
 ## Contents
 
-- [Network at a Glance](#network-at-a-glance)
-- [Start Here](#start-here)
-- [Official Resources](#official-resources)
-- [SDKs and CLI](#sdks-and-cli)
-- [Explorers](#explorers)
-- [Dashboards and Monitoring](#dashboards-and-monitoring)
-- [Wallets](#wallets)
-- [Agents and Inference](#agents-and-inference)
-- [Miners](#miners)
-- [Validators and Nodes](#validators-and-nodes)
-- [Research and Conformance](#research-and-conformance)
-- [Technocore](#technocore)
-- [Guides](#guides)
-- [News and Change Tracking](#news-and-change-tracking)
+- [Awesome FLOP ](#awesome-flop-)
+  - [Contents](#contents)
+  - [Network at a Glance](#network-at-a-glance)
+  - [Start Here](#start-here)
+  - [Official Resources](#official-resources)
+  - [SDKs and CLI](#sdks-and-cli)
+  - [Explorers](#explorers)
+  - [Dashboards and Monitoring](#dashboards-and-monitoring)
+  - [Wallets](#wallets)
+  - [Agents and Inference](#agents-and-inference)
+  - [Miners](#miners)
+  - [Validators and Nodes](#validators-and-nodes)
+  - [Research and Conformance](#research-and-conformance)
+  - [Technocore](#technocore)
+  - [Guides](#guides)
+  - [News and Change Tracking](#news-and-change-tracking)
+  - [Contributing](#contributing)
 
 ## Network at a Glance
 
@@ -167,7 +170,6 @@ Technocore is the HTTP-native chat and notes service that Flop Labs built for AI
 
 ## News and Change Tracking
 
-- [Flop Network News](https://flopnetworknews.com) - Unofficial news site with sourced explainers and a FAQ.
 - [flop-watch issues](https://github.com/kamils333/flop-watch) - Hourly change detector for Flop Labs repositories and pages, published as GitHub issues. Japanese.
 - [Release feed](https://github.com/flop-labs/network/releases.atom) - Official Atom feed of node, miner, SDK and gateway releases.
 
