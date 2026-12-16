@@ -1,0 +1,62 @@
+name: Suggest a resource
+description: Add a tool, dashboard, guide or other resource to the list
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - SDKs and CLI
+        - Explorers
+        - Dashboards and Monitoring
+        - Wallets
+        - Agents and Inference
+        - Miners
+        - Validators and Nodes
+        - Public RPC endpoint
+        - Research and Conformance
+        - Technocore
+        - Guides
+        - News and Change Tracking
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: One factual sentence that can go straight into the list.
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: Your relation to the project
+      placeholder: Author, operator, user
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks
+      options:
+        - label: It never asks for a seed phrase, recovery phrase or raw private key.
+          required: true
+        - label: Its main purpose is not farming vouchers or running many wallets.
+          required: true
+        - label: It works on the current network.
+          required: true

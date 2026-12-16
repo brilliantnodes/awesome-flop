@@ -1,0 +1,28 @@
+name: Report an entry
+description: Tell us about a broken, outdated, misleading or unsafe entry
+title: "Report: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name or link
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Broken link
+        - Outdated or abandoned
+        - Wrong description or section
+        - Unsafe or misleading
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you see?
+      description: Do not post keys, seed phrases or working exploits.
+    validations:
+      required: true

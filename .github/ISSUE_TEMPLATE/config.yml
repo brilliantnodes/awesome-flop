@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with FLOP Network itself
+    url: https://github.com/flop-labs/network/issues/new/choose
+    about: Report node, gateway, faucet or docs problems to Flop Labs.
