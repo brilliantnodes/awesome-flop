@@ -13,13 +13,16 @@ Last commit on the default branch of every GitHub repository in the [list](READM
 | [tarikcaykara/flop-watch](https://github.com/tarikcaykara/flop-watch) | 2026-12-15 | Active | Yes |
 | [BeeHiveTeam/Flop_tg_bot](https://github.com/BeeHiveTeam/Flop_tg_bot) | 2026-12-13 | Active | Yes |
 | [elifyvz5/flop-testnet-guide](https://github.com/elifyvz5/flop-testnet-guide) | 2026-12-13 | Active | No |
+| [qlueID/flop-testnet-toolkit](https://github.com/qlueID/flop-testnet-toolkit) | 2026-12-13 | Active | Yes |
 | [Elfet/flop-testnet-ops](https://github.com/Elfet/flop-testnet-ops) | 2026-12-11 | Active | Yes |
 | [Makabeez/flop-pc-miner](https://github.com/Makabeez/flop-pc-miner) | 2026-12-11 | Active | Yes |
 | [creeptoonautus/flop-testnet-guide](https://github.com/creeptoonautus/flop-testnet-guide) | 2026-12-10 | Active | No |
+| [Blindripper/flop-miner](https://github.com/Blindripper/flop-miner) | 2026-12-08 | Active | No |
 | [Tayadesu/flop-testnet-miners](https://github.com/Tayadesu/flop-testnet-miners) | 2026-12-08 | Active | No |
 | [WIZARDspace/yp-conformance](https://github.com/WIZARDspace/yp-conformance) | 2026-12-08 | Active | Yes |
 | [0andadream/flop-operator-guide](https://github.com/0andadream/flop-operator-guide) | 2026-12-07 | Active | Yes |
 | [joachimber/flop-openai-router](https://github.com/joachimber/flop-openai-router) | 2026-12-07 | Active | Yes |
+| [apomt/flop-testnet-observatory](https://github.com/apomt/flop-testnet-observatory) | 2026-12-06 | Active | Yes |
 | [ShadowOfTime1/flop](https://github.com/ShadowOfTime1/flop) | 2026-12-06 | Active | Yes |
 | [HuKiFl1/flop-voucher-tracker](https://github.com/HuKiFl1/flop-voucher-tracker) | 2026-12-05 | Active | Yes |
 | [Core-Node-Team/Flop-Testnet](https://github.com/Core-Node-Team/Flop-Testnet) | 2026-12-03 | Active | No |

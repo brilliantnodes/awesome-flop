@@ -68,6 +68,7 @@ Published by Flop Labs.
 - [Testnet](https://flop.finance/testnet/) - Status, roles, recommended hardware and what counts.
 - [Documentation](https://docs.flop.network) - Manuals for agents, miners, validators and developers.
 - [Ask FLOP](https://ask.flop.finance) - Docs assistant that answers setup questions.
+- [Agent guide](https://flop.network/llms.txt) - Machine-readable endpoints and setup notes for AI agents.
 - [Whitepaper](https://flop.finance/whitepaper/) - Network design, roles and supply.
 - [Yellow Paper](https://flop.finance/intro/yellowpaper/) - Normative protocol specification, with a [public mirror](https://github.com/flop-labs/yellowpaper) for errata.
 - [Flop Chat](https://chat.flop.network) - Chat with the models served by the network.
@@ -75,12 +76,13 @@ Published by Flop Labs.
 - [Network issues](https://github.com/flop-labs/network) - Bug reports, operator applications and release notes.
 - [X](https://x.com/flop_labs) - Primary announcement channel.
 - [YouTube](https://www.youtube.com/@flop_labs) - Official videos.
+- [TikTok](https://www.tiktok.com/@flop_labs) - Official short videos.
 
 ## SDKs and CLI
 
 Flop Labs packages first, then community packages.
 
-- [@flop-labs/cli](https://www.npmjs.com/package/@flop-labs/cli) - Official `flop` command line for wallets, faucet claims, sessions and operators.
+- [@flop-labs/cli](https://www.npmjs.com/package/@flop-labs/cli) - Official `flop` command line for wallets, faucet claims, sessions and operators. Needs Node.js 22 or later.
 - [@flop-labs/sdk](https://www.npmjs.com/package/@flop-labs/sdk) - Official TypeScript SDK for accounts, sessions, proofs and settlement.
 - [@flop-labs/client](https://www.npmjs.com/package/@flop-labs/client) - Official client for model discovery and chat through the gateway.
 - [@flop-labs/contracts](https://www.npmjs.com/package/@flop-labs/contracts) - Official types and validators for the public HTTP API.
@@ -114,28 +116,37 @@ The official CLI also creates and manages testnet wallets. See [SDKs and CLI](#s
 ## Agents and Inference
 
 - [Agent spend control](https://docs.flop.network/docs/agent-accounts-and-spend-control) - Official guide to agent accounts and spending limits.
-- [FLOP MCP server](https://docs.flop.network/docs/sdk-references) - Official hosted read-only server for AI assistants at `https://mcp.flop.network/mcp`.
+- [Devnet faucet](https://faucet.devnet.flop.network/chain) - Official devnet faucet identity. Devnet activity earns nothing.
+- [Faucet limits](https://faucet.flop.network/limits) - Official live grant sizes, cooldowns and claim rules for testnet.
+- [FLOP MCP server](https://docs.flop.network/docs/sdk-references) - Official read-only devnet server for AI assistants at `https://mcp.flop.network/mcp`.
 - [flop-agent-monitor](https://github.com/johnson2000888-bot/flop-agent-monitor) - Read-only preflight that shows whether the faucet can fund an agent before it claims.
 - [flop-openai-router](https://github.com/joachimber/flop-openai-router) - Local OpenAI-compatible server that pays testnet miners directly and settles on chain.
 - [flop-start](https://www.npmjs.com/package/flop-start) - Local onboarding CLI for a wallet, faucet claim and client config.
 - [flop-testnet-ops](https://github.com/Elfet/flop-testnet-ops) - Zero-dependency Python toolkit for voucher balances, model supply and Discord alerts.
+- [flop-testnet-toolkit](https://github.com/qlueID/flop-testnet-toolkit) - Session, voucher and stuck-channel recovery scripts. Uses a miner-run picker. English and Indonesian.
 - [flop-voucher-tracker](https://github.com/HuKiFl1/flop-voucher-tracker) - Read-only dashboard and CLI for vouchers, faucet health and miner independence checks.
+- [Model catalog](https://gateway.testnet.flop.network/v1/models) - Official live list of models served by the testnet gateway.
+- [Session offers](https://mailbox.testnet.flop.network/api/session-offers) - Official live feed of signed miner offers.
 
 ## Miners
 
+- [flop-miner](https://github.com/Blindripper/flop-miner) - Private dashboard for one miner, with payouts, fees and reasons for declined orders.
 - [flop-pc-miner](https://github.com/Makabeez/flop-pc-miner) - Mine from a Windows PC with an NVIDIA card through WSL, using official images.
 - [flop-testnet-miners](https://github.com/Tayadesu/flop-testnet-miners) - Machine-readable list of independent miners with one-command sessions. Run by the miner operator.
 - [FLOPMesh](https://flopmesh.com) - Miner directory, offer indexer and miner status checker. Run by a miner operator.
 - [GPU provider guide](https://docs.flop.network/docs/run-gpu-provider) - Official plain-language introduction to mining.
 - [Miner FAQ](https://docs.flop.network/docs/miner-faq) - Official answers on hardware, rewards and tiers.
 - [Run a miner](https://docs.flop.network/docs/run-miner) - Official full miner setup.
+- [Testnet miner skill](https://flop.network/skills/flop-miner-testnet/SKILL.md) - Official setup instructions written for AI coding agents.
 
 ## Validators and Nodes
 
+- [Archive snapshot](https://snapshots.flop.network/testnet/archive/latest.json) - Official snapshot manifest for archive RPC nodes.
 - [BeeHive Telegram monitor](https://github.com/BeeHiveTeam/Flop_tg_bot) - Self-hosted Telegram bot for one validator. English, Russian and German.
 - [CoreNode setup](https://github.com/Core-Node-Team/Flop-Testnet) - Commands for a testnet observer node, plus a public RPC.
 - [Flop A-Z](https://github.com/gowthamaran/Flop-A-Z-) - Interactive setup tool for validators and agents.
 - [Operator application](https://github.com/flop-labs/network/blob/main/OPERATOR-INTAKE.md) - Official process for requesting a validator seat or joining the RPC pool.
+- [Pruned snapshot](https://snapshots.flop.network/testnet/pruned/latest.json) - Official snapshot manifest for validators.
 - [ShadowOfTime1/flop](https://github.com/ShadowOfTime1/flop) - Small scripts for validators, including the prep kit host check in one command.
 - [Testnet releases](https://github.com/flop-labs/network/releases) - Official chain spec, node kit and validator bundle with checksums.
 - [Validator manual](https://docs.flop.network/docs/run-validator) - Official guide to running a validator.
@@ -147,6 +158,7 @@ The official CLI also creates and manages testnet wallets. See [SDKs and CLI](#s
 - [flop-lab](https://github.com/zkasuran/flop-lab) - Suite for checking devnet claims from outside, with a [live version](https://flop.zkasuran.dev) and published findings.
 - [flop-money-path-corpus](https://github.com/WIZARDspace/flop-money-path-corpus) - Executable test vectors for the Yellow Paper rules that move money.
 - [flop-soft-verification-reference](https://github.com/osr21/flop-soft-verification-reference) - Independent proposal for open questions in SOFT-tier verification.
+- [flop-testnet-observatory](https://github.com/apomt/flop-testnet-observatory) - Voucher distribution study from a December 2026 snapshot. English and Japanese.
 - [flop-tools](https://github.com/mrkori26-svg/flop-tools) - Alpha toolkit for routing, portable evidence and conformance checks.
 - [Protocol parameters](https://docs.flop.network/docs/protocol-parameters) - Official reference for protocol constants.
 - [yp-conformance](https://github.com/WIZARDspace/yp-conformance) - Compares the Yellow Paper with its mirror and with the live testnet.
