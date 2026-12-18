@@ -130,7 +130,7 @@ The official CLI also creates and manages testnet wallets. See [SDKs and CLI](#s
 
 ## Miners
 
-- [flop-earn](https://github.com/brilliantnodes/flop-earn) - Feed and pick endpoint for Brilliant Nodes' H100 miners, plus a one-file Node.js script that runs one session with the official CLI and checks on FLOPScan that it settled. Run by a miner operator.
+- [flop-earn](https://github.com/brilliantnodes/flop-earn) - Feed and pick endpoint for Brilliant Nodes' H100 miners, plus a script that runs one session and checks it settled. Run by a miner operator.
 - [flop-miner](https://github.com/Blindripper/flop-miner) - Private dashboard for one miner, with payouts, fees and reasons for declined orders.
 - [flop-pc-miner](https://github.com/Makabeez/flop-pc-miner) - Mine from a Windows PC with an NVIDIA card through WSL, using official images.
 - [flop-testnet-miners](https://github.com/Tayadesu/flop-testnet-miners) - Machine-readable list of independent miners with one-command sessions. Run by the miner operator.
